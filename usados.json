@@ -573,13 +573,13 @@
     "web": "Taquilla.com",
     "titulo": "Entradas Las Irresponsables",
     "url": "https://www.taquilla.com/entradas/las-irresponsables",
-    "contexto": "Del 04-12-2026 al 10-01-2027 Entradas Las Irresponsables Desde 13,20€ +INFO"
+    "contexto": "Del 04-12-2026 al 10-01-2027 Entradas Las Irresponsables Desde 14,00€ +INFO"
   },
   "3c690802636956a2f8293a773b35b4181f9d1a8b6e3debc6bcb11d46374d8734": {
     "web": "Taquilla.com",
     "titulo": "Entradas La madre que me parió",
     "url": "https://www.taquilla.com/entradas/la-madre-que-me-pario",
-    "contexto": "Del 04-12-2026 al 30-05-2027 Entradas La madre que me parió Desde 10,50€ +INFO"
+    "contexto": "Del 04-12-2026 al 30-05-2027 Entradas La madre que me parió Desde 18,00€ +INFO"
   },
   "89e316d4cd8d16e4d60901cd804763565fa04e098ade5c7e06e56662d34af54d": {
     "web": "Taquilla.com",
@@ -1750,7 +1750,7 @@
     "web": "Taquilla.com",
     "titulo": "El cascanueces - Teatro Colegio Mayor Elias Ahúja",
     "url": "https://www.taquilla.com/entradas/we-call-it-ballet",
-    "contexto": "Del 12-12-2026 al 20-03-2027 We Call It Ballet Desde 14,35€ +INFO Del 26-01-2027 al 21-02-2027 El lago de los cisnes – Ballet Clásico Internacional Desde 14,00€ +INFO Del 05-12-2026 al 21-03-2027 Ballet of Lights Desde 15,75€ +INFO Del 12-12-2026 al 14-02-2027 El Cascanueces - Royal Russian Ballet Desde 14,64€ +INFO Del 30-12-2026 al 28-02-2027 La Bella Durmiente - Ballet Clásico Internacional Desde 14,00€ +INFO Madrid Del 11-12-2026 al 13-12-2026 El Cascanueces - El Corral de Usera Desde 20,11€ +INFO Madrid Del 16-02-2027 al 21-02-2027 El lago de los cisnes - Tatiana Solovieva Producciones Desde 25,00€ +INFO Madrid Del 24-04-2027 al 25-04-2027 Don Quijote, el Ballet Desde 19,02€ +INFO Madrid El 20-12-2026 El cascanueces - Teatro Colegio Mayor Elias Ahúja Desde 20,00€ +INFO"
+    "contexto": "Del 12-12-2026 al 20-03-2027 We Call It Ballet Desde 14,35€ +INFO Del 08-12-2026 al 09-01-2027 El Cascanueces - Ballet de Kiev Desde 17,00€ +INFO Del 26-01-2027 al 21-02-2027 El lago de los cisnes – Ballet Clásico Internacional Desde 14,00€ +INFO Del 05-12-2026 al 21-03-2027 Ballet of Lights Desde 15,75€ +INFO Del 12-12-2026 al 14-02-2027 El Cascanueces - Royal Russian Ballet Desde 14,64€ +INFO Del 30-12-2026 al 28-02-2027 La Bella Durmiente - Ballet Clásico Internacional Desde 14,00€ +INFO Madrid Del 11-12-2026 al 13-12-2026 El Cascanueces - El Corral de Usera Desde 20,11€ +INFO Madrid Del 16-02-2027 al 21-02-2027 El lago de los cisnes - Tatiana Solovieva Producciones Desde 25,00€ +INFO Madrid Del 24-04-2027 al 25-04-2027 Don Quijote, el Ballet Desde 19,02€ +INFO Madrid El 20-12-2026 El cascanueces - Teatro Colegio Mayor Elias Ahúja Desde 20,00€ +INFO"
   },
   "0dff65edcc27db3b5272931e217198b4c917505a8af39a426b5caa1e7a3a845c": {
     "web": "Taquilla.com",
@@ -1829,5 +1829,11 @@
     "titulo": "Teseo Teatro",
     "url": "https://www.taquilla.com/madrid/teseo-teatro-madrid",
     "contexto": "Teseo Teatro Ver Cartelera +INFO"
+  },
+  "73417751458c7f5a4766042f1890fe25d28055e556a335640d8af43d12a4316a": {
+    "web": "Taquilla.com",
+    "titulo": "Entradas Señora Einstein",
+    "url": "https://www.taquilla.com/entradas/senora-einstein",
+    "contexto": "Del 23-01-2027 al 17-04-2027 Entradas Señora Einstein Desde 9,00€ +INFO"
   }
 }
