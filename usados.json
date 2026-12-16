@@ -735,7 +735,7 @@
     "web": "Taquilla.com",
     "titulo": "Entradas Calle Esperanza",
     "url": "https://www.taquilla.com/entradas/calle-esperanza",
-    "contexto": "Del 19-12-2026 al 30-05-2027 Entradas Calle Esperanza Desde 6,00€ +INFO"
+    "contexto": "Del 20-12-2026 al 30-05-2027 Entradas Calle Esperanza Desde 6,00€ +INFO"
   },
   "4c503b55eba1c21bffee1783bbd856f452790a5cff2fdbda24a9c0ce52a5b3a0": {
     "web": "Taquilla.com",
@@ -747,7 +747,7 @@
     "web": "Taquilla.com",
     "titulo": "Entradas La Pasión Infinita con Pepón Nieto",
     "url": "https://www.taquilla.com/entradas/la-pasion-infinita-con-pepon-nieto",
-    "contexto": "Del 16-12-2026 al 17-01-2027 Entradas La Pasión Infinita con Pepón Nieto Desde 14,40€ +INFO"
+    "contexto": "Del 16-12-2026 al 19-03-2027 Entradas La Pasión Infinita con Pepón Nieto Desde 6,00€ +INFO"
   },
   "7feccebf94bcf7fe23f0382f26e8c8cb82ec4befb73404e1ff9e02f0ec84e71b": {
     "web": "Taquilla.com",
@@ -1901,5 +1901,17 @@
     "titulo": "Entradas A Puerta Cerrada, Versión de Ainhoa Amestoy",
     "url": "https://www.taquilla.com/entradas/a-puerta-cerrada-version-de-ainhoa-amestoy",
     "contexto": "Del 16-12-2026 al 14-03-2027 Entradas A Puerta Cerrada, Versión de Ainhoa Amestoy Desde 8,40€ +INFO"
+  },
+  "be3c44ba4008bc79f0db44c129ee75aa78a083bcb67b42b064c4561324a11dad": {
+    "web": "Taquilla.com",
+    "titulo": "Entradas Toc Toc",
+    "url": "https://www.taquilla.com/entradas/toc-toc",
+    "contexto": "Del 11-03-2027 al 31-03-2027 Entradas Toc Toc Desde 17,62€ +INFO"
+  },
+  "5ce2e4eff456fa9af17b6db02827d9db49307735ac7056268462b1d3abaafb45": {
+    "web": "Taquilla.com",
+    "titulo": "La del medio, la de Los Chichos, por Marta Fandiño",
+    "url": "https://www.taquilla.com/entradas/la-del-medio-la-de-los-chichos-por-marta-fandino",
+    "contexto": "Del 14-01-2027 al 16-01-2027 La del medio, la de Los Chichos, por Marta Fandiño Desde 14,00€ +INFO"
   }
 }
