@@ -1750,7 +1750,7 @@
     "web": "Taquilla.com",
     "titulo": "Ballet of Lights",
     "url": "https://www.taquilla.com/entradas/we-call-it-ballet",
-    "contexto": "Del 27-12-2026 al 20-03-2027 We Call It Ballet Desde 18,00€ +INFO Del 26-01-2027 al 01-08-2027 El lago de los cisnes – Ballet Clásico Internacional Desde 14,00€ +INFO Del 30-12-2026 al 28-02-2027 La Bella Durmiente - Ballet Clásico Internacional Desde 14,00€ +INFO Del 31-01-2027 al 21-03-2027 Ballet of Lights Desde 17,20€ +INFO Del 08-02-2027 al 20-02-2027 Ballet Nacional de Georgia Desde 30,00€ +INFO Del 13-01-2027 al 14-02-2027 El Cascanueces - Royal Russian Ballet Desde 25,00€ +INFO Madrid Del 16-02-2027 al 21-02-2027 El lago de los cisnes - Tatiana Solovieva Producciones Desde 25,00€ +INFO Madrid Del 24-04-2027 al 25-04-2027 Don Quijote, el Ballet Desde 19,02€ +INFO"
+    "contexto": "Del 27-12-2026 al 20-03-2027 We Call It Ballet Desde 18,00€ +INFO Del 26-01-2027 al 01-08-2027 El lago de los cisnes – Ballet Clásico Internacional Desde 14,00€ +INFO Del 30-12-2026 al 28-02-2027 La Bella Durmiente - Ballet Clásico Internacional Desde 14,00€ +INFO Del 31-01-2027 al 21-03-2027 Ballet of Lights Desde 17,20€ +INFO Del 13-01-2027 al 14-02-2027 El Cascanueces - Royal Russian Ballet Desde 25,00€ +INFO Del 08-02-2027 al 20-02-2027 Ballet Nacional de Georgia Desde 30,00€ +INFO Madrid Del 16-02-2027 al 21-02-2027 El lago de los cisnes - Tatiana Solovieva Producciones Desde 25,00€ +INFO Madrid Del 24-04-2027 al 25-04-2027 Don Quijote, el Ballet Desde 19,02€ +INFO"
   },
   "0dff65edcc27db3b5272931e217198b4c917505a8af39a426b5caa1e7a3a845c": {
     "web": "Taquilla.com",
@@ -1949,5 +1949,11 @@
     "titulo": "Sara Baras - Infinita",
     "url": "https://www.atrapalo.com/entradas/teatro-gran-via_l1499",
     "contexto": "Novedad Sara Baras - Infinita Teatro Gran Vía Teatro Gran Vía (Madrid) Danza 05 feb al 04 abr 90 minutos Español Adultos"
+  },
+  "498f041ccc84ddd6059d4145e2eeca7855e0092d8d9cd1f46d6c14b24144bfc0": {
+    "web": "Taquilla.com",
+    "titulo": "Entradas La Mujer Puerca",
+    "url": "https://www.taquilla.com/entradas/la-mujer-puerca",
+    "contexto": "Del 13-01-2027 al 17-01-2027 Entradas La Mujer Puerca Desde 14,00€ +INFO"
   }
 }
